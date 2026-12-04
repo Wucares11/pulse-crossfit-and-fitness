@@ -1,0 +1,13 @@
+{
+  "name": "free-react-templates-kinesis-standalone",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev -w @free-react-templates/kinesis",
+    "build": "npm run build -w @free-react-templates/kinesis",
+    "preview": "npm run preview -w @free-react-templates/kinesis",
+    "typecheck": "npm run typecheck -w @free-react-templates/kinesis"
+  }
+}
